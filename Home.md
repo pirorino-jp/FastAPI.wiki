@@ -1,5 +1,5 @@
 1. 動作メモ
-AWS Fargateでの動作を想定
+> AWS Fargateでの動作を想定
 docker imageは pirorino/nbcfastapi に存在。そちらのディレクトリ構成は、/app/NBC/にmain.pyを配置、users等のフォルダはその配下に展開
 例）
  /app/NBC/main.py
